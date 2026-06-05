@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro y Contacto</title>
+</head>
+<body>
+
+    <h1>App de Música</h1>
+
+    <h2>Registro</h2>
+
+    <form action="TU_ENDPOINT_AQUI" method="POST">
+
+        <fieldset>
+            <legend>Datos personales</legend>
+
+            <label for="nombre">Nombre completo:</label><br>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+            <br><br>
+
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required>
+            <br><br>
+
+            <label for="password">Contraseña:</label><br>
+            <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres" minlength="8" required>
+            <br><br>
+
+            <label for="edad">Edad:</label><br>
+            <input type="number" id="edad" name="edad" min="13" max="100" required>
+            <br><br>
+
+            <label for="fecha">Fecha de nacimiento:</label><br>
+            <input type="date" id="fecha" name="fecha_nacimiento" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Datos de usuario</legend>
+
+            <label for="usuario">Nombre de usuario:</label><br>
+            <input
+                type="text"
+                id="usuario"
+                name="usuario"
+                placeholder="Entre 5 y 12 caracteres"
+                minlength="5"
+                maxlength="12"
+                pattern="[A-Za-z0-9]{5,12}"
+                title="Debe tener entre 5 y 12 caracteres alfanuméricos"
+                required>
+            <br><br>
+
+            <label for="pais">País:</label><br>
+            <select id="pais" name="pais" required>
+                <option value="">Seleccione un país</option>
+                <option value="Argentina">Argentina</option>
+                <option value="Uruguay">Uruguay</option>
+                <option value="Chile">Chile</option>
+                <option value="Brasil">Brasil</option>
+            </select>
+            <br><br>
+
+            <label for="ciudad">Ciudad:</label><br>
+            <input list="ciudades" id="ciudad" name="ciudad" placeholder="Ingrese su ciudad" required>
+
+            <datalist id="ciudades">
+                <option value="Buenos Aires">
+                <option value="Córdoba">
+                <option value="Rosario">
+                <option value="Mendoza">
+                <option value="Montevideo">
+            </datalist>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Información adicional</legend>
+
+            <p>Género:</p>
+
+            <input type="radio" id="masculino" name="genero" value="Masculino" required>
+            <label for="masculino">Masculino</label>
+
+            <input type="radio" id="femenino" name="genero" value="Femenino">
+            <label for="femenino">Femenino</label>
+
+            <input type="radio" id="otro" name="genero" value="Otro">
+            <label for="otro">Otro</label>
+
+            <br><br>
+
+            <p>Intereses:</p>
+
+            <input type="checkbox" id="rock" name="intereses" value="Rock">
+            <label for="rock">Rock</label>
+
+            <input type="checkbox" id="pop" name="intereses" value="Pop">
+            <label for="pop">Pop</label>
+
+            <input type="checkbox" id="trap" name="intereses" value="Trap">
+            <label for="trap">Trap</label>
+
+            <br><br>
+
+            <label for="bio">Biografía corta:</label><br>
+            <textarea id="bio" name="biografia" rows="4" maxlength="200" placeholder="Contanos algo sobre vos" required></textarea>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Registrarse</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Contacto</h2>
+
+    <form action="TU_ENDPOINT_AQUI" method="POST">
+
+        <label for="nombre_contacto">Nombre:</label><br>
+        <input type="text" id="nombre_contacto" name="nombre_contacto" placeholder="Ingrese su nombre" required>
+        <br><br>
+
+        <label for="email_contacto">Email:</label><br>
+        <input type="email" id="email_contacto" name="email_contacto" placeholder="ejemplo@gmail.com" required>
+        <br><br>
+
+        <label for="motivo">Motivo de contacto:</label><br>
+        <select id="motivo" name="motivo" required>
+            <option value="">Seleccione una opción</option>
+            <option value="Consulta">Consulta</option>
+            <option value="Soporte">Soporte</option>
+            <option value="Sugerencia">Sugerencia</option>
+            <option value="Otro">Otro</option>
+        </select>
+        <br><br>
+
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escriba su mensaje" required></textarea>
+        <br><br>
+
+        <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+        <label for="terminos">Acepto los términos y condiciones</label>
+        <br><br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</body>
+</html>
